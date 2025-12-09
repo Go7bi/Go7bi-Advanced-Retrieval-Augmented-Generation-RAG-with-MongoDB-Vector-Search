@@ -1,0 +1,2 @@
+# Advanced-Retrieval-Augmented-Generation-RAG-with-MongoDB-Vector-Search
+Project implements an advanced Retrieval-Augmented Generation (RAG) pipeline powered by MongoDB Vector Search and OpenAI embeddings. It demonstrates how to build a scalable, production-ready system that stores vectorized documents in MongoDB, retrieves the most relevant context using similarity search, and generates accurate responses using LLMs.
